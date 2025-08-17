@@ -1,0 +1,12 @@
+[project]
+name = "casted-clipboard"
+version = "0.1.0"
+description = "A text splitter tool for LLM interactions"
+requires-python = ">=3.8"
+
+[project.scripts]
+casted-clipboard = "casted_clipboard:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
