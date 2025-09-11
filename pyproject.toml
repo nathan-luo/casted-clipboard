@@ -1,8 +1,30 @@
 [project]
 name = "casted-clipboard"
-version = "0.1.0"
-description = "A text splitter tool for LLM interactions"
+version = "0.2.0"
+description = "A smarter text splitter for LLM interactions"
+authors = [
+    {name = "Casted Clipboard", email = "hello@casted.dev"}
+]
+readme = "README.md"
+license = {text = "MIT"}
 requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
+keywords = ["text", "splitting", "llm", "ai", "clipboard", "gui", "tkinter"]
 
 [project.scripts]
 casted-clipboard = "casted_clipboard:main"
@@ -10,3 +32,8 @@ casted-clipboard = "casted_clipboard:main"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "build>=1.2.2.post1",
+]
